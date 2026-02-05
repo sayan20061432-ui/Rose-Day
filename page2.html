@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>A Rose</title>
+<style>
+body{margin:0; background:black; color:white; text-align:center; overflow:hidden; font-family:Georgia;}
+h1{color:#ff5f8f; margin-top:80px;}
+p{margin:10px 0;}
+a{display:inline-block; margin-top:30px; color:#ff5f8f; text-decoration:none; font-size:18px;}
+.rose{position:absolute; top:-50px; animation:fall 6s linear infinite;}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg);}}
+</style>
+</head>
+<body>
+<h1>A Rose, Just For You</h1>
+<p>Some Feelings Are Quiet</p>
+<p>They Don't Rush, They Don't Shout</p>
+<p>They Wait For The Right Moment</p>
+<a href="page3.html">Let's Begin</a>
+<script>
+for(let i=0;i<25;i++){
+ let r=document.createElement('div');
+ r.innerHTML='🌹'; r.className='rose';
+ r.style.left=Math.random()*100+'vw';
+ r.style.animationDuration=4+Math.random()*4+'s';
+ document.body.appendChild(r);
+}
+</script>
+</body>
+</html>

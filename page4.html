@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Unlock</title>
+<style>
+body{background:#ff7aa2; color:white; text-align:center; font-family:Georgia;}
+h1{color:#b3003b;}
+#heart{font-size:60px; cursor:pointer; animation:pulse 1s infinite;}
+@keyframes pulse{50%{transform:scale(1.2);}}
+</style>
+</head>
+<body>
+<h1>A Little Surprise For You</h1>
+<p>Just A Small Gesture, Made With Love 💫</p>
+<div id="heart">💖</div>
+<p id="load">Tap the heart to unlock (0%)</p>
+<script>
+let l=0;
+heart.onclick=()=>{
+ l+=25; load.innerText=`Tap the heart to unlock (${l}%)`;
+ if(l>=100) location.href='page5.html';
+}
+</script>
+</body>
+</html>

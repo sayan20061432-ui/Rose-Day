@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Petals</title>
+<style>
+body{background:#000; color:white; text-align:center; font-family:Georgia;}
+.petal{font-size:40px; margin:15px; cursor:pointer; display:inline-block;}
+#msg{margin-top:25px; min-height:40px;}
+#next{display:none; color:#ff5f8f; text-decoration:none; font-size:18px;}
+</style>
+</head>
+<body>
+<h2>Tap Each One To Reveal Messages</h2>
+<div id="petals">
+  <span class="petal">🌸</span><span class="petal">🌸</span><span class="petal">🌸</span><span class="petal">🌸</span><span class="petal">🌸</span><span class="petal">🌸</span>
+</div>
+<div id="msg"></div>
+<a id="next" href="page4.html">Continue🌹</a>
+<script>
+const messages=[
+"Your Smile Feels Like Home",
+"You Make Ordinary Days Special",
+"I Feel Calm When I Think Of You",
+"You Are My Favorite Thought",
+"Every Rose Reminds Me Of You",
+"You Make My Heart Softer"
+];
+let count=0;
+document.querySelectorAll('.petal').forEach((p,i)=>{
+ p.onclick=()=>{
+  document.getElementById('msg').innerText=messages[i];
+  if(++count===6) document.getElementById('next').style.display='inline-block';
+ }
+});
+</script>
+</body>
+</html>
